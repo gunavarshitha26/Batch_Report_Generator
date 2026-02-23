@@ -1,0 +1,6 @@
+studentId,name,attendancePercent,avgMarks,status
+1,Alice,90.0,80.0,PASS
+2,Bob,75.0,60.0,PASS
+3,Charlie,40.0,45.0,FAIL
+4,David,80.0,,FAIL
+5,Eva,95.0,90.0,PASS
